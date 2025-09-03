@@ -1,0 +1,78 @@
+body {
+    background: linear-gradient(135deg, #f0f4f8 0%, #d9e2ec 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.custom-card {
+    border: none;
+    background: #fff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.form-label {
+    font-weight: 600;
+}
+
+.custom-range {
+    height: 12px;
+    background-color: #e9ecef;
+    border-radius: 10px;
+    appearance: none;
+}
+
+/* Estilo para el thumb (el círculo) del control deslizante */
+.custom-range::-webkit-slider-thumb {
+    width: 24px;
+    height: 24px;
+    background: #fff;
+    border: 2px solid #ccc;
+    border-radius: 50%;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+    appearance: none;
+    margin-top: -6px; /* Ajuste para centrar el thumb */
+}
+
+.custom-range::-moz-range-thumb {
+    width: 24px;
+    height: 24px;
+    background: #fff;
+    border: 2px solid #ccc;
+    border-radius: 50%;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+    cursor: pointer;
+}
+
+/* Colores de los thumbs */
+#rojo-range::-webkit-slider-thumb { border-color: #dc3545; }
+#verde-range::-webkit-slider-thumb { border-color: #198754; }
+#azul-range::-webkit-slider-thumb { border-color: #0d6efd; }
+
+#rojo-range::-moz-range-thumb { border-color: #dc3545; }
+#verde-range::-moz-range-thumb { border-color: #198754; }
+#azul-range::-moz-range-thumb { border-color: #0d6efd; }
+
+
+.custom-input {
+    border-radius: 10px;
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    transition: all 0.3s ease;
+}
+
+.custom-input:focus {
+    border-color: #ced4da;
+    box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+    background-color: #fff;
+}
+
+.custom-picker {
+    height: 50px;
+    border-radius: 10px;
+    border: 1px solid #dee2e6;
+}
+
+.color-display-box {
+    border: 1px solid #dee2e6;
+    transition: background-color 0.3s ease;
+}
